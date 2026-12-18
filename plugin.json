@@ -1,0 +1,17 @@
+{
+  "name": "sec-container-kubernetes-hardening",
+  "displayName": "Container Image Hardening, Seccomp, and Pod Security Standards (Gia cố Container Image, Seccomp và chuẩn bảo mật Kubernetes Pod)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sec-container-kubernetes-hardening",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Container Image Hardening, Seccomp, and Pod Security Standards | Gia cố Container Image, Seccomp và chuẩn bảo mật Kubernetes Pod - Siết chặt Dockerfile, container image và cấu hình",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sec-container-kubernetes-hardening (Gia cố Container Image, Seccomp và chuẩn bảo mật Kubernetes Pod) to my current task",
+    "Validate inputs and checklist for sec-container-kubernetes-hardening"
+  ]
+}
